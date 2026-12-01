@@ -1,14 +1,15 @@
 import { initializeApp } from "firebase/app";
+import { getStorage } from "firebase/storage";
 
 const firebaseConfig = {
-  apiKey: "AIzaSyDYZE0-NQNSe4LigTXxodLp93dYBJiIPkU",
-  authDomain: "aktu-helper.firebaseapp.com",
-  projectId: "aktu-helper",
-  storageBucket: "aktu-helper.firebasestorage.app",
-  messagingSenderId: "304474397880",
-  appId: "1:304474397880:web:3b131dc2534ace8561e84d",
+  apiKey: "AIzaSyBMu7TsH9S0lh4wwceDvJfogecrXOlf9x4",
+  authDomain: "aktu-helper-139df.firebaseapp.com",
+  projectId: "aktu-helper-139df",
+  storageBucket: "aktu-helper-139df.firebasestorage.app",
+  messagingSenderId: "871592546806",
+  appId: "1:871592546806:web:207d0c47a938f5fe8af7d7",
 };
 
 const app = initializeApp(firebaseConfig);
 
-export default app;
+export const storage = getStorage(app);
