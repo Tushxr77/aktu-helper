@@ -1,1 +1,207 @@
+
 @import "tailwindcss";
+
+/* Enable class-based dark mode */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* =========================
+   GLOBAL STYLES
+========================= */
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background-color: #f8fafc;
+  color: #0f172a;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* =========================
+   DARK MODE - OBSIDIAN
+========================= */
+
+html.dark,
+html.dark body,
+html.dark #root {
+  background-color: #080d19 !important;
+  color: #eaf0ff !important;
+}
+
+/* Main sections */
+html.dark main,
+html.dark section,
+html.dark footer {
+  color: #eaf0ff;
+}
+
+/* Cards and containers */
+html.dark .bg-white,
+html.dark .bg-gray-50,
+html.dark .bg-gray-100,
+html.dark .bg-slate-50,
+html.dark .bg-slate-100 {
+  background-color: #111b2e !important;
+  color: #eaf0ff !important;
+}
+
+/* Soft colored sections */
+html.dark .bg-blue-50,
+html.dark .bg-indigo-50,
+html.dark .bg-purple-50,
+html.dark .bg-cyan-50 {
+  background-color: #17243b !important;
+  color: #eaf0ff !important;
+}
+
+/* Headings */
+html.dark .text-gray-900,
+html.dark .text-gray-800,
+html.dark .text-gray-700,
+html.dark .text-black {
+  color: #f1f5ff !important;
+}
+
+/* Paragraphs and secondary text */
+html.dark .text-gray-600,
+html.dark .text-gray-500,
+html.dark .text-gray-400 {
+  color: #aab7cc !important;
+}
+
+/* Accent colors */
+html.dark .text-blue-600,
+html.dark .text-blue-700 {
+  color: #818cf8 !important;
+}
+
+/* Borders */
+html.dark .border,
+html.dark .border-t,
+html.dark .border-b,
+html.dark .border-l,
+html.dark .border-r {
+  border-color: #283752 !important;
+}
+
+/* Cards hover */
+html.dark .hover\:bg-gray-100:hover,
+html.dark .hover\:bg-gray-50:hover,
+html.dark .hover\:bg-white:hover {
+  background-color: #1b2942 !important;
+}
+
+/* Inputs */
+html.dark input,
+html.dark textarea,
+html.dark select {
+  background-color: #111b2e !important;
+  color: #eaf0ff !important;
+  border-color: #34445f !important;
+}
+
+/* Placeholder */
+html.dark input::placeholder,
+html.dark textarea::placeholder {
+  color: #8191aa !important;
+}
+
+/* Primary buttons */
+html.dark .bg-blue-600 {
+  background-color: #4f46e5 !important;
+  color: #ffffff !important;
+}
+
+/* Button hover */
+html.dark .hover\:bg-blue-700:hover {
+  background-color: #4338ca !important;
+}
+
+/* Cyan highlights */
+html.dark .text-cyan-500,
+html.dark .text-cyan-600 {
+  color: #22d3ee !important;
+}
+
+/* Focus outline */
+html.dark button:focus-visible,
+html.dark a:focus-visible,
+html.dark input:focus-visible,
+html.dark select:focus-visible,
+html.dark textarea:focus-visible {
+  outline: 2px solid #818cf8;
+  outline-offset: 3px;
+}
+
+/* Smooth theme transition */
+body,
+nav,
+section,
+article,
+footer {
+  transition:
+    background-color 0.25s ease,
+    color 0.25s ease,
+    border-color 0.25s ease;
+}
+
+/* =========================
+   HOME PAGE DARK MODE FIX
+========================= */
+
+/* Home page background */
+html.dark .bg-slate-50 {
+  background-color: #080d19 !important;
+}
+
+/* Slate cards */
+html.dark .bg-white {
+  background-color: #111b2e !important;
+}
+
+/* Slate text */
+html.dark .text-slate-900,
+html.dark .text-slate-800,
+html.dark .text-slate-700 {
+  color: #eaf0ff !important;
+}
+
+html.dark .text-slate-600,
+html.dark .text-slate-500 {
+  color: #aab7cc !important;
+}
+
+/* Hero section gradient */
+html.dark .bg-gradient-to-br {
+  background: linear-gradient(
+    135deg,
+    #111b2e,
+    #17243b,
+    #1b2942
+  ) !important;
+}
+
+/* Hero card */
+html.dark .bg-white\/70 {
+  background-color: rgba(17, 27, 46, 0.7) !important;
+}
+
+/* CTA gradient */
+html.dark .bg-gradient-to-r {
+  background: linear-gradient(
+    135deg,
+    #3730a3,
+    #4338ca,
+    #312e81
+  ) !important;
+}
+
+/* Home page card borders */
+html.dark .border-slate-100,
+html.dark .border-slate-200 {
+  border-color: #283752 !important;
+}
