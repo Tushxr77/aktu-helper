@@ -1,5 +1,5 @@
 const branchesData = {
-  "B.Tech": [
+  "BTech": [
     "CSE",
     "IT",
     "ECE",
